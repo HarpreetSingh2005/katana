@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import LoadingScreen from './components/LoadingScreen';
 import Scene1 from './components/Scene1';
 import Scene2 from './components/Scene2';
@@ -43,6 +44,8 @@ function App() {
         <Scene3 />
         <Scene4 />
       </div>
+      
+      <Analytics />
     </>
   );
 }
